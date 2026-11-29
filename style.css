@@ -1,0 +1,163 @@
+
+
+:root {
+  --theme-color: #00a0a0;
+  --bg-color: #ffffff;
+  --text-color: #333333;
+  --card-bg: #f9f9f9;
+  --border-color: #e0e0e0;
+  --canvas-bg: #f0fafa;
+}
+
+body.dark-mode {
+  --theme-color: #26c6da;
+  --bg-color: #1e1e1e;
+  --text-color: #f0f0f0;
+  --card-bg: #2c2c2c;
+  --border-color: #444444;
+  --canvas-bg: #142828;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0 auto;
+  max-width: 800px;
+  padding: 30px 20px;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: sans-serif;
+  line-height: 1.6;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: dashed 2px var(--theme-color);
+  margin-bottom: 24px;
+}
+
+.header h1 {
+  border-bottom: none;
+  margin: 0;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.profile-img {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid var(--theme-color);
+}
+
+h1, h2, h3 {
+  color: var(--theme-color);
+  border-bottom: dashed 0.1em var(--theme-color);
+  padding-bottom: 4px;
+}
+
+section {
+  margin-bottom: 32px;
+}
+
+a {
+  color: var(--theme-color);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+li::before {
+  content: "★ ";
+  color: var(--theme-color);
+}
+
+table {
+  border-spacing: 0;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+tr {
+  background-color: var(--bg-color);
+}
+
+tr:nth-child(2n) {
+  background-color: var(--card-bg);
+}
+
+th {
+  background: var(--theme-color);
+  color: #fff;
+  width: 30%;
+  text-align: left;
+}
+
+th, td {
+  border: solid 1px var(--border-color);
+  padding: 0.6rem 0.8rem;
+}
+
+.btn {
+  cursor: pointer;
+  background-color: var(--theme-color);
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 16px;
+  font-size: 0.9rem;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+.media-wrapper iframe {
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+.game-box {
+  background-color: var(--card-bg);
+  padding: 16px;
+  border-radius: 12px;
+  border: 1px solid var(--border-color);
+  text-align: center;
+}
+
+.game-status {
+  font-weight: bold;
+  margin-top: 0;
+}
+
+#game-canvas {
+  background-color: var(--canvas-bg);
+  border: 2px solid var(--theme-color);
+  border-radius: 8px;
+  max-width: 100%;
+  cursor: crosshair;
+  margin-bottom: 10px;
+}
+
+
+

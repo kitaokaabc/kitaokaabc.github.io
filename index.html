@@ -1,0 +1,103 @@
+
+
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="style.css" rel="stylesheet">
+    <title>kitaokaのポートフォリオ</title>
+  </head>
+  <body>
+    <header class="header">
+      <h1>kitaoka</h1>
+      <button id="theme-toggle" class="btn">🌙 ダークモード</button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <img src="poodle_kawaii.png" alt="プードルのアイコン" class="profile-img">
+        <div>
+          <h2>About</h2>
+          <p>ランニングが趣味です。自分のペースで距離を伸ばしています！</p>
+        </div>
+      </section>
+
+      <section>
+        <h3>Profile</h3>
+        <ul>
+          <li>名前：Kitaoka</li>
+          <li>所在地：北海道</li>
+          <li>興味・関心：有機生物学</li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Micro-Cell（自作ミニゲーム）</h3>
+        <p>マウスで緑青色の細胞を動かし、小さな栄養を食べて成長させよう！<br>
+        赤いウイルスより小さいときに触れるとゲームオーバーですが、大きく育てば逆に吸収できます。</p>
+        
+        <div class="game-box">
+          <p id="game-status" class="game-status">サイズ50でクリア！</p>
+          <canvas id="game-canvas" width="360" height="360"></canvas>
+          <br>
+          <button id="restart-btn" class="btn">🔄 もう一度遊ぶ</button>
+        </div>
+      </section>
+
+      <section>
+        <h3>Skills</h3>
+        <table>
+          <tr>
+            <th>OS</th>
+            <td>Windows</td>
+          </tr>
+          <tr>
+            <th>Tool, MiddleWare</th>
+            <td>Git, GitHub</td>
+          </tr>
+          <tr>
+            <th>Language</th>
+            <td>HTML, CSS, JavaScript</td>
+          </tr>
+        </table>
+      </section>
+
+      <section>
+        <h3>History</h3>
+        <table>
+          <tr>
+            <th>2026年</th>
+            <td><a href="https://zen.ac.jp/" target="_blank" rel="noopener noreferrer">ZEN大学</a> 入学</td>
+          </tr>
+        </table>
+      </section>
+
+      <section>
+        <h3>好きな動画</h3>
+        <div class="media-wrapper">
+          <iframe
+            width="560"
+            height="315"
+            src="https://www.youtube.com/embed/tSySgu7CFFI?si=ESxlND9qToTT_mHo"
+            title="YouTube video player"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </section>
+
+      <section>
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="mailto:263zs03371@student.zen.ac.jp">263zs03371@student.zen.ac.jp</a></li>
+        </ul>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
